@@ -2,7 +2,7 @@
 .env.local
 backend/.env
 frontend/.env.local
-api
+api/
 # Python & Local DB
 venv/
 __pycache__/
