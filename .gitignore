@@ -2,7 +2,7 @@
 .env.local
 backend/.env
 frontend/.env.local
-/api
+api/gemini_key.txt
 # Python & Local DB
 venv/
 __pycache__/
